@@ -19,4 +19,4 @@
 
 ### Fog
 
-- Fog Definitions
+- [Fog Definitions](https://github.com/IMB11-Mods/JavaEditionMods/wiki/Fog-%E2%80%90-Fog-Definitions)
