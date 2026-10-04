@@ -1,7 +1,7 @@
 ### Sounds
 
 - Data and Resources
-   - Adding Custom Block Sounds
+   - [Adding Custom Block Sounds](https://github.com/IMB11-Mods/JavaEditionMods/wiki/Sounds-%E2%80%90-Adding-Custom-Block-Sounds)
    - Changing/Adding Dynamic Sounds
    - Using Custom Sound Events
 - Configuration
