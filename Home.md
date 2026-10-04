@@ -11,6 +11,10 @@
    - [Configuring Sound Events](https://github.com/IMB11-Mods/JavaEditionMods/wiki/Sounds-%E2%80%90-Configuring-Sound-Events)
    - [Changing Pitch and Volume](https://github.com/IMB11-Mods/JavaEditionMods/wiki/Sounds-%E2%80%90-Changing-Pitch-and-Volume)
 
+## Fog
+
+- [Fog Definitions](https://github.com/IMB11-Mods/JavaEditionMods/wiki/Fog-%E2%80%90-Fog-Definitions)
+
 ## Contact me:
 - Need support for a project of mine? [Join my Discord server here.](https://discord.imb11.dev/)
 - For business-related inquiries, you should email me here: `contact {at} cal.engineer`
