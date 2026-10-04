@@ -6,7 +6,7 @@
    - [Custom Sound Events](https://github.com/IMB11-Mods/JavaEditionMods/wiki/Sounds-%E2%80%90-Custom-Sound-Events)
 - Configuration
    - [Configuring Sound Events](https://github.com/IMB11-Mods/JavaEditionMods/wiki/Sounds-%E2%80%90-Configuring-Sound-Events)
-   - Changing Pitch and Volume
+   - [Changing Pitch and Volume](https://github.com/IMB11-Mods/JavaEditionMods/wiki/Sounds-%E2%80%90-Changing-Pitch-and-Volume)
 
 ### SkinShuffle
 
